@@ -1,0 +1,258 @@
+{
+    "featured": {
+        "id": "m1",
+        "title": "Interstellar Resonance",
+        "description": "When a team of rogue astronauts discovers a mysterious frequency echoing from the edge of the galaxy, they embark on a perilous journey that challenges everything they know about time, space, and human connection.",
+        "rating": "9.8",
+        "year": "2026",
+        "duration": "2h 45m",
+        "match": "99%",
+        "ageRating": "PG-13",
+        "genres": [
+            "Sci-Fi",
+            "Adventure",
+            "Drama"
+        ],
+        "director": "Elena Rostova",
+        "cast": [
+            "Michael Chang",
+            "Sarah Jenkins",
+            "David Oyelowo"
+        ],
+        "backdrop": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564",
+        "poster": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564",
+        "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+    },
+    "trending": [
+        {
+            "id": "t1",
+            "title": "Neon Horizons",
+            "description": "In a sprawling cyberpunk metropolis where mega-corporations control everything, a team of elite hackers discover a conspiracy that could reshape society. Blending neon-soaked visuals with mind-bending action sequences, they navigate a dangerous world of virtual realities and corporate assassins.",
+            "match": "97%",
+            "year": "2025",
+            "ageRating": "R",
+            "duration": "1 Season",
+            "poster": "https://images.unsplash.com/photo-1605806616949-1e87b487cb2a",
+            "backdrop": "https://images.unsplash.com/photo-1605806616949-1e87b487cb2a",
+            "rating": "9.2",
+            "director": "Akira Tanaka",
+            "cast": [
+                "Kenji Nakamura",
+                "Priya Sharma",
+                "Alex Chen"
+            ],
+            "genres": [
+                "Cyberpunk",
+                "Action"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": "t2",
+            "title": "The Last Artisan",
+            "description": "In a world consumed by technology, one craftsperson maintains the ancient traditions of their ancestors. This epic tale follows their journey to preserve heritage and magic in a digitized world, challenging the boundaries between past and future.",
+            "match": "95%",
+            "year": "2026",
+            "ageRating": "PG",
+            "duration": "1h 50m",
+            "poster": "https://images.unsplash.com/photo-1493246507139-91e8fad9978e",
+            "backdrop": "https://images.unsplash.com/photo-1493246507139-91e8fad9978e",
+            "rating": "8.9",
+            "director": "Sofia Bergstrom",
+            "cast": [
+                "Emma Stone",
+                "Oscar Isaac",
+                "Tilda Swinton"
+            ],
+            "genres": [
+                "Drama",
+                "Fantasy"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": "t3",
+            "title": "Abyssal Secrets",
+            "description": "Deep beneath the ocean's surface lies a mystery that shouldn't be disturbed. When a research team discovers an ancient civilization, they uncover secrets that could change everything. A gripping thriller about the price of discovery.",
+            "match": "92%",
+            "year": "2024",
+            "ageRating": "TV-MA",
+            "duration": "3 Seasons",
+            "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23",
+            "backdrop": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23",
+            "rating": "8.7",
+            "director": "James Cameron",
+            "cast": [
+                "Zoe Saldana",
+                "Sam Worthington",
+                "Sigourney Weaver"
+            ],
+            "genres": [
+                "Thriller",
+                "Mystery"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": "t4",
+            "title": "Quantum Leap",
+            "description": "A physicist discovers the ability to jump between parallel universes, only to find themselves hunted by forces across dimensions. An explosive sci-fi adventure with reality-bending action and stunning visual effects.",
+            "match": "89%",
+            "year": "2025",
+            "ageRating": "PG-13",
+            "duration": "2h 10m",
+            "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+            "backdrop": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+            "rating": "8.5",
+            "director": "Denis Villeneuve",
+            "cast": [
+                "Timothée Chalamet",
+                "Rebecca Ferguson",
+                "Mark Ruffalo"
+            ],
+            "genres": [
+                "Sci-Fi",
+                "Action"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": "t5",
+            "title": "Shadow Protocol",
+            "description": "A retired spy is pulled back into the game when a shadow organization targets their family. With cutting-edge technology and betrayals at every turn, they must navigate a deadly game of espionage.",
+            "match": "88%",
+            "year": "2026",
+            "ageRating": "R",
+            "duration": "2h 5m",
+            "poster": "https://images.unsplash.com/photo-1549880338-65dd4bd82f28",
+            "backdrop": "https://images.unsplash.com/photo-1549880338-65dd4bd82f28",
+            "rating": "8.4",
+            "director": "Christopher Nolan",
+            "cast": [
+                "Tom Cruise",
+                "Rebecca Ferguson",
+                "Henry Cavill"
+            ],
+            "genres": [
+                "Action",
+                "Spy"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        }
+    ],
+    "topRated": [
+        {
+            "id": "r1",
+            "title": "Echoes of Eternity",
+            "description": "An epic retelling of a historical empire's rise and fall, told through the eyes of those who lived it. With sweeping cinematography and powerful performances, this is cinema at its grandest.",
+            "match": "98%",
+            "year": "2023",
+            "ageRating": "R",
+            "duration": "2h 30m",
+            "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1",
+            "backdrop": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1",
+            "rating": "9.4",
+            "director": "Ridley Scott",
+            "cast": [
+                "Joaquin Phoenix",
+                "Cate Blanchett",
+                "Ralph Fiennes"
+            ],
+            "genres": [
+                "Epic",
+                "Historical"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": "r2",
+            "title": "Mindscape",
+            "description": "Explore the darkest corners of the human psyche in this psychological thriller. A brilliant therapist enters her patient's mind to confront unimaginable horrors. Reality blurs in unexpected ways.",
+            "match": "96%",
+            "year": "2025",
+            "ageRating": "TV-MA",
+            "duration": "2 Seasons",
+            "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0",
+            "backdrop": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0",
+            "rating": "9.1",
+            "director": "Ari Aster",
+            "cast": [
+                "Toni Collette",
+                "Gabriel Byrne",
+                "Alex Wolff"
+            ],
+            "genres": [
+                "Sci-Fi",
+                "Psychological"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": "r3",
+            "title": "Wilderness Survival",
+            "description": "A stunning documentary that follows brave adventurers through some of Earth's most extreme environments. Witness the raw beauty and danger of nature in breathtaking 4K cinematography.",
+            "match": "94%",
+            "year": "2024",
+            "ageRating": "PG-13",
+            "duration": "1h 45m",
+            "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
+            "backdrop": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
+            "rating": "8.8",
+            "director": "Werner Herzog",
+            "cast": [
+                "Narrator: Morgan Freeman"
+            ],
+            "genres": [
+                "Documentary",
+                "Nature"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": "r4",
+            "title": "City Lights",
+            "description": "A charming romantic comedy about two unlikely people finding love in the bustling city. With witty dialogue, genuine chemistry, and heartwarming moments that will make you smile.",
+            "match": "93%",
+            "year": "2026",
+            "ageRating": "PG",
+            "duration": "1h 55m",
+            "poster": "https://images.unsplash.com/photo-1514565131-fce0801e5785",
+            "backdrop": "https://images.unsplash.com/photo-1514565131-fce0801e5785",
+            "rating": "8.6",
+            "director": "Greta Gerwig",
+            "cast": [
+                "Saoirse Ronan",
+                "Timothée Chalamet",
+                "Florence Pugh"
+            ],
+            "genres": [
+                "Romance",
+                "Comedy"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": "r5",
+            "title": "The Architect",
+            "description": "A brilliant architect discovers that their most famous building holds a dark secret. As they uncover the truth, they become entangled in a web of crime and corruption.",
+            "match": "91%",
+            "year": "2025",
+            "ageRating": "R",
+            "duration": "2h 15m",
+            "poster": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+            "backdrop": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+            "rating": "8.3",
+            "director": "David Fincher",
+            "cast": [
+                "Rami Malek",
+                "Charlize Theron",
+                "Michael Shannon"
+            ],
+            "genres": [
+                "Thriller",
+                "Crime"
+            ],
+            "trailerUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        }
+    ]
+}
